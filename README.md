@@ -22,6 +22,12 @@ The [assignment CSV](src/data/companies.csv) contains **600 fictional registrati
 
 </details>
 
+## AI conversations
+
+[Development conversation (original Markdown)](ai-chats/company-search-development.md) · [Shared ChatGPT conversation](https://chatgpt.com/share/6b335a32-bc90-83ee-949e-19851c36f463)
+
+The export covers dataset analysis, search design, implementation, testing and deployment. Some embedded screenshot links may expire. The [desktop](docs/desktop.png) and [mobile](docs/mobile.png) screenshots are also available in this repository.
+
 ## Run locally
 
 Use Node.js 24 and npm. No API keys, database or environment file are required.
